@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Ohio
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Ohio, United States, which global-law reads at `united-states/ohio-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Ohio, United States, which global-law reads at `united-states/ohio/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Ohio in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 49,603 decisions from 1846-01-17 to the end of the source (Ohio App. 3d, Ohio Law Abs., Ohio App., Ohio App. 2d, N.E.3d, Ohio App. Unrep., Ohio C.C. Dec., Ohio C.A., Ohio C.C. (N.S.), Ohio L.R., Ohio Misc.).
